@@ -1,0 +1,12 @@
+
+========== COMPARABLE SHAPES ==========
+1. Run demo (sample shapes)
+2. Enter my own shapes and sort them
+3. Compare two shapes
+4. Exit
+Enter your choice (1-4): 9
+  Invalid choice. Enter a number from 1 to 4.
+Enter your choice (1-4): hello
+  Invalid input 'hello'. Please enter a whole number.
+Enter your choice (1-4): 4
+Thank you. Goodbye!

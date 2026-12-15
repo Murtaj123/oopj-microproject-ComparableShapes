@@ -1,0 +1,31 @@
+
+========== COMPARABLE SHAPES ==========
+1. Run demo (sample shapes)
+2. Enter my own shapes and sort them
+3. Compare two shapes
+4. Exit
+Enter your choice (1-4): 1
+
+Before sorting:
+ 1. Circle     radius = 5.0                 Area =      78.54
+ 2. Rectangle  length = 4.0, width = 6.0    Area =      24.00
+ 3. Triangle   base = 3.0, height = 8.0     Area =      12.00
+ 4. Square     side = 7.0                   Area =      49.00
+ 5. Circle     radius = 2.0                 Area =      12.57
+ 6. Rectangle  length = 10.0, width = 9.0   Area =      90.00
+
+After sorting (smallest to largest):
+ 1. Triangle   base = 3.0, height = 8.0     Area =      12.00
+ 2. Circle     radius = 2.0                 Area =      12.57
+ 3. Rectangle  length = 4.0, width = 6.0    Area =      24.00
+ 4. Square     side = 7.0                   Area =      49.00
+ 5. Circle     radius = 5.0                 Area =      78.54
+ 6. Rectangle  length = 10.0, width = 9.0   Area =      90.00
+
+========== COMPARABLE SHAPES ==========
+1. Run demo (sample shapes)
+2. Enter my own shapes and sort them
+3. Compare two shapes
+4. Exit
+Enter your choice (1-4): 4
+Thank you. Goodbye!

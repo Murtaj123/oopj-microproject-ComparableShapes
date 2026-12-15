@@ -1,0 +1,29 @@
+
+========== COMPARABLE SHAPES ==========
+1. Run demo (sample shapes)
+2. Enter my own shapes and sort them
+3. Compare two shapes
+4. Exit
+Enter your choice (1-4): 3
+
+First shape:
+  1. Circle   2. Rectangle   3. Triangle   4. Square
+  Choose shape type (1-4): 1
+  Radius: 5
+
+Second shape:
+  1. Circle   2. Rectangle   3. Triangle   4. Square
+  Choose shape type (1-4): 4
+  Side: 8
+
+Circle     radius = 5.0                 Area =      78.54
+Square     side = 8.0                   Area =      64.00
+Result: First shape is BIGGER than the second.
+
+========== COMPARABLE SHAPES ==========
+1. Run demo (sample shapes)
+2. Enter my own shapes and sort them
+3. Compare two shapes
+4. Exit
+Enter your choice (1-4): 4
+Thank you. Goodbye!

@@ -1,0 +1,51 @@
+
+========== COMPARABLE SHAPES ==========
+1. Run demo (sample shapes)
+2. Enter my own shapes and sort them
+3. Compare two shapes
+4. Exit
+Enter your choice (1-4): 2
+How many shapes (2-20)? abc
+  Invalid input 'abc'. Please enter a whole number.
+How many shapes (2-20)? 1
+  Invalid choice. Enter a number from 2 to 20.
+How many shapes (2-20)? 3
+
+Shape 1 of 3:
+  1. Circle   2. Rectangle   3. Triangle   4. Square
+  Choose shape type (1-4): 1
+  Radius: 5
+
+Shape 2 of 3:
+  1. Circle   2. Rectangle   3. Triangle   4. Square
+  Choose shape type (1-4): 3
+  Base: -5
+  Value must be greater than 0 and less than 1,000,000.
+  Base: xyz
+  Invalid input 'xyz'. Please enter a number.
+  Base: 4
+  Height: 2
+
+Shape 3 of 3:
+  1. Circle   2. Rectangle   3. Triangle   4. Square
+  Choose shape type (1-4): 2
+  Length: 3
+  Width: 5
+
+Before sorting:
+ 1. Circle     radius = 5.0                 Area =      78.54
+ 2. Triangle   base = 4.0, height = 2.0     Area =       4.00
+ 3. Rectangle  length = 3.0, width = 5.0    Area =      15.00
+
+After sorting (smallest to largest):
+ 1. Triangle   base = 4.0, height = 2.0     Area =       4.00
+ 2. Rectangle  length = 3.0, width = 5.0    Area =      15.00
+ 3. Circle     radius = 5.0                 Area =      78.54
+
+========== COMPARABLE SHAPES ==========
+1. Run demo (sample shapes)
+2. Enter my own shapes and sort them
+3. Compare two shapes
+4. Exit
+Enter your choice (1-4): 4
+Thank you. Goodbye!
